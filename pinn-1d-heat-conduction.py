@@ -1,13 +1,13 @@
 # -------------------------------------------------------------------- #
-# Mohammad Rezanejad Nafouti (mxr861@case.edu)                         #
+# Mohammad Rezanejadnafouti (mxr861@case.edu)                          #
 # PhD student, Dept. of Civil Engineering                              #
 # Case Western Reserve University                                      #
 # -------------------------------------------------------------------- #
 
 # -------------------------------------------------------------------- #
-# PINN for 1D steady heat conduction                  #
+# PINN for 1D steady heat conduction                                   #
 # with both Dirichlet and Neumann boundary conditions                  #
-# See Fish and Belytschko (2007), p.99                                #
+# See Fish and Belytschko (2007), p.99                                 #
 # -------------------------------------------------------------------- #
 
 
