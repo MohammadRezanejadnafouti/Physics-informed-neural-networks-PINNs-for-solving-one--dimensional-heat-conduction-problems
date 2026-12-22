@@ -1,6 +1,6 @@
 # -------------------------------------------------------------------- #
 # Mohammad Rezanejadnafouti (mxr861@case.edu)                          #
-# PhD student, Dept. of Civil Engineering                              #
+# Dept. of Civil Engineering                                           #
 # Case Western Reserve University                                      #
 # -------------------------------------------------------------------- #
 
